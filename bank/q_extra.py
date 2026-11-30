@@ -1,0 +1,182 @@
+"""Longer questions: extra Paper 2 content (thermal, fields, nuclear) and extra option questions, so mock papers can be
+filled to exact totals with variety."""
+from gen.model import Q, P, T
+
+QUESTIONS = [
+    # ------------------------------------------------------------------ Paper 2
+    Q("X2-01", "ideal-gases", title="A car tyre warms up", parts=[
+        P(r"A tyre of volume 0.010 m$^3$ contains air at 2.4 × 10$^5$ Pa and 280 K. Calculate the amount of air in moles.", 2, [r"1.0 mol;", r"$n=\frac{pV}{RT}$;"], d=1, answer="1.0 mol", unit="mol"),
+        P(r"After a journey the air is at 310 K. Assuming the volume is constant, calculate the new pressure.", 2, [r"2.7 × 10$^5$ Pa;", r"$\frac{p}{T}$ constant;"], d=1,
+          answer=r"2.7 × 10$^5$ Pa", unit="Pa"),
+        P(r"State the ratio of the mean kinetic energy of the molecules after the journey to that before.", 1, [r"$\frac{310}{280}$ = 1.11;"], d=2),
+        P(r"Explain, in terms of molecules, why the pressure increases.", 3,
+          [r"Molecules move faster (higher mean kinetic energy);", r"They collide with the walls more often;", r"And with a greater change of momentum per collision, so greater force per unit area;"], d=2),
+    ]),
+    Q("X2-02", "gravitational-fields", title="Energy of an orbiting satellite", parts=[
+        P(r"A 500 kg satellite orbits the Earth at radius 7.0 × 10$^6$ m. Calculate its orbital speed.", 2, [r"7.5 × 10$^3$ m s$^{-1}$;", r"$v=\sqrt{\frac{GM}{r}}$;"], d=2,
+          answer=r"7.5 × 10$^3$ m s$^{-1}$", unit=r"m s$^{-1}$"),
+        P(r"Calculate its orbital period.", 2, [r"5.8 × 10$^3$ s;", r"$T=\frac{2\pi r}{v}$;"], d=2, answer=r"5.8 × 10$^3$ s", unit="s"),
+        P(r"Calculate its kinetic energy and its total energy.", 3, [r"$E_k$ = 1.4 × 10$^{10}$ J;", r"$E_p=-\frac{GMm}{r}$ = −2.8 × 10$^{10}$ J;", r"Total = −1.4 × 10$^{10}$ J;"], d=3),
+        P(r"Explain why energy must be supplied to move the satellite to a higher orbit even though its kinetic energy decreases.", 2,
+          [r"Potential energy increases (becomes less negative) by twice as much as kinetic energy decreases;", r"So total energy increases;"], d=4),
+    ]),
+    Q("X2-03", "magnetic-fields", title="A velocity selector", also=["electric-fields"], parts=[
+        P(r"Electrons pass undeflected through crossed electric and magnetic fields of 2.0 × 10$^4$ V m$^{-1}$ and 5.0 × 10$^{-3}$ T. Calculate their speed.", 2,
+          [r"4.0 × 10$^6$ m s$^{-1}$;", r"$eE=Bev$ so $v=\frac{E}{B}$;"], d=2, answer=r"4.0 × 10$^6$ m s$^{-1}$", unit=r"m s$^{-1}$"),
+        P(r"Explain why only electrons of this speed pass undeflected.", 2, [r"Electric force is independent of speed; magnetic force is proportional to speed;", r"Forces balance only at one speed;"], d=3),
+        P(r"The electric field is switched off. Calculate the radius of the electrons' path.", 2, [r"4.6 × 10$^{-3}$ m;", r"$r=\frac{mv}{Be}$;"], d=2, answer=r"4.6 × 10$^{-3}$ m", unit="m"),
+        P(r"State the direction of the magnetic force relative to the velocity.", 1, [r"Perpendicular to the velocity (towards the centre of the circle);"], d=1),
+    ]),
+    Q("X2-04", "capacitors", title="A camera flash", parts=[
+        P(r"A 150 μF capacitor is charged to 300 V. Calculate the energy stored.", 1, [r"6.8 J;"], d=1),
+        P(r"It discharges through the flash tube in 1.0 ms. Calculate the average power.", 1, [r"6.8 kW;"], d=1),
+        P(r"It is recharged through a 5.0 kΩ resistor from a 300 V supply. Calculate the time to reach 99% of full charge.", 3,
+          [r"3.5 s;", r"$Q=Q_0(1-e^{-t/RC})$ with $\frac{Q}{Q_0}$ = 0.99;", r"$t=-RC\ln 0.01$, $RC$ = 0.75 s;"], d=4, answer="3.5 s", unit="s"),
+        P(r"Describe and explain how the charging current varies with time.", 3,
+          [r"Current is largest at the start;", r"As charge builds up the capacitor pd rises, so the pd across the resistor falls;", r"Current decreases exponentially towards zero;"], d=3),
+    ]),
+    Q("X2-05", "electromagnetic-induction", title="Power transmission", parts=[
+        P(r"A power station delivers 200 MW at 400 kV. Calculate the current in the transmission line.", 1, [r"500 A;"], d=1),
+        P(r"The line has a resistance of 5.0 Ω. Calculate the power wasted and express it as a percentage of the power delivered.", 3, [r"$I^2R$;", r"1.25 MW;", r"0.63%;"], d=2),
+        P(r"Show that transmitting the same power at 25 kV would be impractical.", 2, [r"Current would be 8000 A;", r"Loss 320 MW – more than the power delivered;"], d=3),
+        P(r"Give two reasons why transformers are not 100% efficient.", 2, [r"Resistance of the coils (heating);", r"Eddy currents / hysteresis in the core / flux leakage;"], d=1),
+    ]),
+    Q("X2-06", "radioactivity", title="Radon", parts=[
+        P(r"Radon-222 has a half-life of 3.8 days. Calculate its decay constant in s$^{-1}$.", 2, [r"2.1 × 10$^{-6}$ s$^{-1}$;", r"$\lambda=\frac{\ln 2}{3.8 \times 86\,400}$;"], d=1,
+          answer=r"2.1 × 10$^{-6}$ s$^{-1}$", unit=r"s$^{-1}$"),
+        P(r"A sample has an activity of 1500 Bq. Calculate the number of radon nuclei.", 1, [r"7.1 × 10$^8$;"], d=1),
+        P(r"Calculate the activity after 10 days.", 2, [r"240 Bq;", r"$A=A_0e^{-\lambda t}$;"], d=2, answer="240 Bq", unit="Bq"),
+        P(r"Explain why radon in homes is a health hazard even though α particles cannot penetrate skin.", 2, [r"Radon is a gas so it is inhaled;", r"α particles are highly ionising and damage lung tissue from inside;"], d=2),
+        P(r"Name one other source of background radiation.", 1, [r"Cosmic rays / rocks / food / medical X-rays / nuclear industry;"], d=1),
+    ]),
+    Q("X2-07", "mass-energy", title="Energy from fission", parts=[
+        P(r"$^{235}\mathrm{U}+\mathrm{n} \rightarrow\ ^{141}\mathrm{Ba}+\ ^{92}\mathrm{Kr}+3\mathrm{n}$. Masses: U-235 235.0439 u, Ba-141 140.9144 u, Kr-92 91.9262 u, n 1.00867 u. Calculate the energy released in MeV.", 3,
+          [r"173 MeV;", r"Mass difference = 0.186 u;", r"× 931.5 MeV;"], d=3, answer="173 MeV", unit="MeV"),
+        P(r"Calculate the energy released when 1.0 kg of uranium-235 undergoes fission.", 2, [r"7.1 × 10$^{13}$ J;", r"Number of nuclei = $\frac{1000}{235}$ × 6.02 × 10$^{23}$;"], d=3,
+          answer=r"7.1 × 10$^{13}$ J", unit="J"),
+        P(r"Explain why the neutrons released must be slowed down in a thermal reactor.", 2, [r"Fast neutrons are unlikely to be absorbed by U-235;", r"Slow (thermal) neutrons are much more likely to cause fission;"], d=2),
+        P(r"State what is meant by a chain reaction.", 1, [r"Neutrons from each fission go on to cause further fissions;"], d=1),
+    ]),
+    Q("X2-08", "electric-fields", title="Forces in the hydrogen atom", also=["gravitational-fields"], parts=[
+        P(r"In a hydrogen atom the electron and proton are 5.3 × 10$^{-11}$ m apart. Calculate the electric and gravitational forces between them and their ratio.", 3,
+          [r"Electric force 8.2 × 10$^{-8}$ N;", r"Gravitational force 3.6 × 10$^{-47}$ N;", r"Ratio 2.3 × 10$^{39}$;"], d=2),
+        P(r"Calculate the electric potential energy of the electron in eV.", 2, [r"−4.3 × 10$^{-18}$ J;", r"−27 eV;"], d=3),
+        P(r"Explain why gravity dominates for planets although it is so much weaker.", 2, [r"Planets are electrically neutral overall, so electric forces cancel;", r"Gravity is always attractive and masses are enormous;"], d=3),
+    ]),
+    Q("X2-09", "electromagnetic-induction", title="A simple generator", parts=[
+        P(r"A 100-turn coil of area 2.5 × 10$^{-3}$ m$^2$ rotates at 25 revolutions per second in a field of 0.40 T. Calculate the peak and rms emf.", 3,
+          [r"$\omega$ = 157 rad s$^{-1}$;", r"Peak = 15.7 V;", r"rms = 11.1 V;"], d=2),
+        P(r"Describe the phase relationship between the flux linkage and the induced emf.", 2, [r"They are 90° (π/2) out of phase;", r"emf is maximum when flux linkage is zero (rate of change greatest);"], d=3),
+        P(r"State the effect on the emf of doubling the rotation speed.", 2, [r"Peak emf doubles;", r"Frequency doubles;"], d=2),
+    ]),
+    Q("X2-10", "thermal-energy", title="Specific latent heat of fusion", kind="prac", parts=[
+        P(r"A 60 W heater in a funnel of ice runs for 300 s and 0.065 kg of meltwater is collected. A control funnel without a heater collects 0.012 kg in the same time. Calculate the specific latent heat of fusion of ice.", 3,
+          [r"3.4 × 10$^5$ J kg$^{-1}$;", r"Mass melted by the heater = 0.053 kg;", r"$l=\frac{Pt}{m}$;"], d=3, answer=r"3.4 × 10$^5$ J kg$^{-1}$", unit=r"J kg$^{-1}$"),
+        P(r"Explain the purpose of the control funnel.", 2, [r"Ice also melts from energy from the surroundings;", r"Subtracting the control mass gives the mass melted by the heater alone;"], d=2),
+        P(r"Suggest why the heater must be fully covered by ice.", 1, [r"So all the heater's energy goes into melting ice, not the air;"], d=2),
+    ]),
+    Q("X2-11", "ideal-gases", title="Deriving the kinetic theory equation", parts=[
+        P(r"Derive $pV=\frac{1}{3}Nm(c_{rms})^2$ for $N$ molecules of mass $m$ in a cube of side $L$.", 6,
+          [r"A molecule with velocity component $u$ hitting a wall has momentum change $2mu$;", r"Time between collisions with that wall $\frac{2L}{u}$;",
+           r"Force on the wall = rate of change of momentum = $\frac{mu^2}{L}$;", r"Pressure = force / area $L^2$: $\frac{mu^2}{L^3}$, and $V=L^3$;",
+           r"Summing over $N$ molecules uses the mean square speed $\overline{u^2}$;", r"Random motion: $\overline{u^2}=\frac{1}{3}\overline{c^2}$, giving $pV=\frac{1}{3}Nm(c_{rms})^2$;"], d=4, ext=True),
+    ]),
+    Q("X2-12", "electromagnetic-induction", title="A magnet falling through a coil", parts=[
+        P(r"A bar magnet falls through a coil connected to a data logger. Describe and explain the shape of the emf–time graph.", 4,
+          [r"An emf pulse as the magnet enters and another as it leaves;", r"The pulses are in opposite directions (flux increasing then decreasing);",
+           r"The second pulse is larger in height;", r"And shorter because the magnet is moving faster (areas equal: same flux change);"], d=4),
+        P(r"State the effect of using a coil with more turns.", 1, [r"Larger emf (greater flux linkage change);"], d=1),
+        P(r"Explain, using Lenz's law, why the magnet falls more slowly if the coil is connected to a resistor.", 2, [r"An induced current flows whose field opposes the magnet's motion;", r"Kinetic energy is transferred to electrical energy / heat;"], d=3),
+    ]),
+    # ------------------------------------------------------------------ Medical physics
+    Q("XB-01", "medical-imaging", title="X-ray production and attenuation", parts=[
+        P(r"Electrons are accelerated through 100 kV in an X-ray tube. Calculate the minimum wavelength of the X-rays produced.", 2, [r"1.2 × 10$^{-11}$ m;", r"$\frac{hc}{\lambda}=eV$;"], d=2,
+          answer=r"1.2 × 10$^{-11}$ m", unit="m"),
+        P(r"Explain why the anode of an X-ray tube rotates.", 2, [r"About 99% of the electrons' energy becomes heat;", r"Rotation spreads the heat over a larger area to avoid melting;"], d=2),
+        P(r"Bone of density 1900 kg m$^{-3}$ has a mass attenuation coefficient of 0.020 m$^2$ kg$^{-1}$. Calculate the fraction of X-ray intensity transmitted through 2.0 cm of bone.", 3,
+          [r"0.47;", r"$\mu=\mu_m\rho$ = 38 m$^{-1}$;", r"$I=I_0e^{-\mu x}$;"], d=3, answer="0.47"),
+        P(r"State why a contrast medium is used to image the digestive tract.", 1, [r"Soft tissues attenuate similarly; barium has a high attenuation so the tract shows clearly;"], d=1),
+    ]),
+    Q("XB-02", "medical-imaging", title="Ultrasound in practice", parts=[
+        P(r"Calculate the wavelength of 3.0 MHz ultrasound in tissue (speed 1540 m s$^{-1}$).", 1, [r"0.51 mm;"], d=1),
+        P(r"Explain the trade-off between resolution and penetration when choosing an ultrasound frequency.", 2, [r"Higher frequency: shorter wavelength, finer resolution;", r"But greater attenuation, so less penetration;"], d=3),
+        P(r"The deepest structure to be imaged is 0.20 m below the skin. Calculate the maximum pulse repetition frequency.", 2, [r"3.9 kHz;", r"Echo time = 2 × 0.20 / 1540 = 260 μs;"], d=3),
+        P(r"Describe how a piezoelectric transducer produces and detects ultrasound.", 3,
+          [r"An alternating pd makes the crystal vibrate (expand and contract);", r"At its resonant frequency producing ultrasound;", r"Returning echoes make it vibrate and produce a pd that is detected;"], d=2),
+        P(r"Give one advantage of ultrasound over X-ray imaging.", 1, [r"Non-ionising / shows soft tissue / real-time imaging;"], d=1),
+    ]),
+    Q("XB-03", "eye-ear", title="Long sight and loudness", parts=[
+        P(r"A long-sighted person has a near point of 1.0 m. Calculate the power of the lens needed to read at 25 cm.", 2, [r"+3.0 D;", r"$P=\frac{1}{0.25}-\frac{1}{1.0}$;"], d=3,
+          answer="+3.0 D", unit="D"),
+        P(r"Describe the spectral response of the three types of cone.", 2, [r"Each type has a peak sensitivity in a different region (red, green, blue);", r"Responses overlap, so colours are seen from combined signals;"], d=2),
+        P(r"Two identical machines each produce 70 dB. Calculate the intensity level when both run.", 2, [r"Intensity doubles;", r"73 dB;"], d=3),
+        P(r"State why two point sources close together may not be resolved by the eye.", 1, [r"Their images fall on the same cone (or adjacent cones without a separating unstimulated cone);"], d=3),
+    ]),
+    # ------------------------------------------------------------------ Engineering physics
+    Q("XC-01", "rotational-dynamics", title="A flywheel bus", parts=[
+        P(r"A flywheel with $I$ = 15 kg m$^2$ spins at 3000 revolutions per minute. Calculate its kinetic energy.", 2, [r"7.4 × 10$^5$ J;", r"$\omega$ = 314 rad s$^{-1}$;"], d=2,
+          answer=r"7.4 × 10$^5$ J", unit="J"),
+        P(r"The bus needs 25 kW. Calculate how long the flywheel can power it.", 1, [r"30 s;"], d=1),
+        P(r"Calculate the torque needed to bring it from rest to 3000 rev min$^{-1}$ in 120 s.", 2, [r"39 N m;", r"$\alpha$ = 2.6 rad s$^{-2}$ and $T=I\alpha$;"], d=2, answer="39 N m", unit="N m"),
+        P(r"Explain why most of a flywheel's mass is placed at its rim, and why it runs in a vacuum.", 3,
+          [r"Mass far from the axis gives a large moment of inertia for its mass;", r"So more energy stored at a given $\omega$;", r"Vacuum reduces air resistance (energy loss);"], d=2),
+    ]),
+    Q("XC-02", "thermodynamics-engines", title="The Otto cycle", parts=[
+        P(r"Calculate the ideal efficiency of an Otto cycle with compression ratio 9 ($\gamma$ = 1.4), using efficiency = $1-\frac{1}{r^{\gamma-1}}$.", 2, [r"0.58 (58%);", r"$9^{0.4}$ = 2.41;"], d=2),
+        P(r"Sketch and label the theoretical Otto cycle on a p–V diagram.", 3, [r"Two adiabatic curves;", r"Two constant-volume vertical lines;", r"Correct direction (clockwise) with heat in at constant volume at high pressure;"], d=3, draw=8),
+        P(r"Give three differences between the actual indicator diagram and the theoretical cycle.", 3,
+          [r"Corners are rounded (valves take time);", r"Extra loop for induction and exhaust (pumping) at low pressure;", r"Lower peak pressure / combustion not instantaneous / heat losses;"], d=3),
+        P(r"Explain why a real engine's efficiency is lower than this ideal value.", 1, [r"Friction, heat losses and incomplete combustion;"], d=2),
+    ]),
+    Q("XC-03", "thermodynamics-engines", title="A refrigerator", parts=[
+        P(r"A refrigerator works between 270 K and 300 K. Calculate its maximum coefficient of performance.", 2, [r"9.0;", r"$\frac{T_C}{T_H-T_C}$;"], d=2, answer="9.0"),
+        P(r"Its actual COP is 3.0 and it extracts heat at 450 W. Calculate its input power and the rate at which it releases heat.", 2, [r"150 W;", r"600 W;"], d=2),
+        P(r"Explain why work must be done to transfer heat from a cold space to a hotter one.", 2, [r"Heat flows naturally only from hot to cold (second law);", r"So energy must be supplied to reverse this;"], d=2),
+        P(r"State where the heat extracted from the inside ends up.", 1, [r"Released to the room (with the work done) at the back of the fridge;"], d=1),
+    ]),
+    # ------------------------------------------------------------------ Turning points
+    Q("XD-01", "wave-particle", title="Why the wave theory failed", parts=[
+        P(r"Give three observations of the photoelectric effect that the wave theory of light could not explain.", 3,
+          [r"Threshold frequency below which no emission occurs, whatever the intensity;", r"Emission is instantaneous;", r"Maximum kinetic energy depends on frequency, not intensity;"], d=2),
+        P(r"Explain how Einstein's photon theory explains a threshold frequency.", 2, [r"Each photon gives its energy $hf$ to one electron;", r"Emission only if $hf$ ≥ work function;"], d=2),
+        P(r"Light of wavelength 254 nm falls on a metal with work function 4.7 eV. Calculate the maximum kinetic energy of the electrons in eV.", 2, [r"0.19 eV;", r"Photon energy 4.89 eV;"], d=2,
+          answer="0.19 eV", unit="eV"),
+        P(r"Name the constant that links photon energy and frequency.", 1, [r"The Planck constant $h$;"], d=1),
+    ]),
+    Q("XD-02", "relativity", title="A journey to a star", parts=[
+        P(r"A spaceship travels at 0.60$c$ to a star 9.0 light years away (Earth frame). Calculate the journey time measured on Earth and by the crew.", 3,
+          [r"Earth: 15 years;", r"$\gamma$ = 1.25;", r"Crew: 12 years;"], d=3),
+        P(r"Calculate the distance to the star measured by the crew.", 1, [r"7.2 light years;"], d=2),
+        P(r"Explain why both measurements are consistent.", 2, [r"Crew see a shorter distance (length contraction);", r"At the same speed, so a shorter time – both agree on the speed;"], d=4),
+        P(r"State what is meant by proper time.", 1, [r"Time measured by a clock at rest relative to the events (in the same frame);"], d=2),
+        P(r"Calculate the kinetic energy of the 1000 kg ship.", 2, [r"$(\gamma-1)mc^2$;", r"2.3 × 10$^{19}$ J;"], d=3),
+    ]),
+    Q("XD-03", "discovery-electron", title="Measuring e/m", parts=[
+        P(r"Electrons in a fine-beam tube move at 2.0 × 10$^7$ m s$^{-1}$ in a circle of radius 0.10 m in a field of 1.14 mT. Calculate their specific charge.", 2,
+          [r"1.75 × 10$^{11}$ C kg$^{-1}$;", r"$\frac{e}{m}=\frac{v}{Br}$;"], d=2, answer=r"1.75 × 10$^{11}$ C kg$^{-1}$", unit=r"C kg$^{-1}$"),
+        P(r"Describe how crossed electric and magnetic fields can be used to find the electrons' speed.", 2, [r"Adjust fields until the beam is undeflected;", r"Then $eE=Bev$, so $v=\frac{E}{B}$;"], d=2),
+        P(r"Explain how the speed could instead be found from the anode pd.", 2, [r"Kinetic energy gained = $eV$;", r"$v=\sqrt{\frac{2eV}{m}}$ – but that needs $\frac{e}{m}$, so combine equations to eliminate $v$;"], d=4),
+        P(r"State how this value compares with the specific charge of a hydrogen ion.", 1, [r"About 1800 times larger;"], d=1),
+    ]),
+    # ------------------------------------------------------------------ Electronics
+    Q("XE-01", "op-amps", title="A light-sensing comparator", parts=[
+        P(r"An op-amp comparator compares the pd from an LDR divider with a reference of 4.5 V from two 10 kΩ resistors across 9.0 V. Explain how the output changes as it gets dark.", 3,
+          [r"LDR resistance rises in the dark, changing the divider pd;", r"When this pd crosses 4.5 V the inputs swap which is larger;", r"Output switches from one saturation value to the other (≈ ±9 V or 0/9 V);"], d=3),
+        P(r"An LED (2.0 V, 20 mA) is driven from the 9.0 V output. Calculate the series resistor needed.", 2, [r"350 Ω;", r"(9.0 − 2.0) / 0.020;"], d=2, answer="350 Ω", unit="Ω"),
+        P(r"Explain why an op-amp is suitable as a comparator.", 2, [r"Very high open-loop gain;", r"So the output saturates for a tiny difference between the inputs;"], d=2),
+        P(r"State the change needed to make the circuit respond to temperature.", 1, [r"Replace the LDR with a thermistor;"], d=1),
+    ]),
+    Q("XE-02", "digital-communication", title="Adders, counters and clocks", parts=[
+        P(r"Write the truth table for a half adder with inputs A, B and outputs Sum and Carry.", 3, [r"00 → S0 C0; 01 → S1 C0;", r"10 → S1 C0;", r"11 → S0 C1 (Sum = XOR, Carry = AND);"], d=2),
+        P(r"State the output of a 4-bit binary counter after 13 pulses.", 1, [r"1101;"], d=1),
+        P(r"Describe the action of a D-type flip-flop.", 2, [r"The output takes the value of D;", r"Only on the rising edge of the clock pulse (then holds it);"], d=3),
+        P(r"An astable has frequency $f=\frac{1.44}{(R_1+2R_2)C}$. Calculate $f$ for $R_1$ = 1.0 kΩ, $R_2$ = 10 kΩ, $C$ = 10 μF.", 2, [r"6.9 Hz;", r"Correct substitution;"], d=2, answer="6.9 Hz", unit="Hz"),
+        P(r"State a use of an astable circuit.", 1, [r"A clock for counters / flashing light;"], d=1),
+    ]),
+    Q("XE-03", "digital-communication", title="Multiplexing and attenuation", parts=[
+        P(r"Voice channels are sampled at 8 kHz with 8 bits per sample. Calculate how many can share a 2.0 Mbit s$^{-1}$ link by time-division multiplexing.", 2, [r"Each channel needs 64 kbit s$^{-1}$;", r"31 channels;"], d=2),
+        P(r"An optical fibre has attenuation 0.20 dB km$^{-1}$. Calculate the fraction of power left after 60 km.", 2, [r"12 dB loss;", r"0.063;"], d=3),
+        P(r"Explain why digital signals are less affected by noise than analogue signals.", 2, [r"Only two levels need to be distinguished;", r"Signals can be regenerated, removing the noise;"], d=2),
+        P(r"State one transmission medium other than optical fibre.", 1, [r"Coaxial cable / twisted pair / radio (free space);"], d=1),
+    ]),
+]
