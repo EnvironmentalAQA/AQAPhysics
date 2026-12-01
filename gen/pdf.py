@@ -310,7 +310,10 @@ class Doc(BaseDocTemplate):
 
 
 def cover(title, sub, minutes, total, paper=None):
-    hrs = f"{minutes // 60} hour{'s' if minutes >= 120 else ''}" + (f" {minutes % 60} minutes" if minutes % 60 else "")
+    if not minutes:                                   # topic papers: suggest AQA's rate (120 minutes for 85 marks)
+        minutes = max(5, round(total * 120 / 85 / 5) * 5)
+    h, mi = divmod(minutes, 60)
+    hrs = " ".join(x for x in (f"{h} hour{'s' if h > 1 else ''}" if h else "", f"{mi} minutes" if mi else "") if x)
     out = [Spacer(1, 0.4 * cm), para("A-level", "h2"), para("PHYSICS", "h1"), Spacer(1, 6), para(title, "h2"), Spacer(1, 4), para(sub),
            Spacer(1, 0.8 * cm)]
     boxes = Table([[para("<b>Materials</b><br/>For this paper you must have:<br/>• a pencil and a ruler<br/>• a scientific calculator<br/>"
