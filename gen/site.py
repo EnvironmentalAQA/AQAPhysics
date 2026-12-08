@@ -236,7 +236,9 @@ def topic_page(t, qs, ms, past, note, pdfs):
     p2 = filters("tm", types=False) + "".join(mcq_html(m, f"Check {i}", r) for i, m in enumerate(ms, 1)) if ms else '<p class="muted">No multiple-choice questions yet.</p>'
     p3 = (filters("tp", types=True) + '<p class="small muted">Every AQA 7408 question with a part on this topic (specimen to June 2025), newest first, '
           'including the Section B multiple-choice questions. The line under the tags shows which topic each numbered part tests. Difficulty comes from '
-          'what the examiners\' report says about how students did, together with the demand of the question.</p>' + "".join(past_html(it, r) for it in past)) \
+          'what the examiners\' report says about how students did, together with the demand of the question. '
+          f'Constants, particle data and equations come from the <a href="{r}official/AQA-7408-DATA.pdf" target="_blank">Data and Formulae Booklet</a>, as in the exam.</p>'
+          + "".join(past_html(it, r) for it in past)) \
         if past else '<p class="muted">No AQA question in the papers indexed has its main focus here.</p>'
     body = (spec + dl + prog + tabs + f'<div class="panel on" id="tn">{notes_html(note)}</div><div class="panel" id="tq">{p1}</div>'
             f'<div class="panel" id="tm">{p2}</div><div class="panel" id="tp">{p3}</div>')
@@ -426,7 +428,8 @@ def search_page():
 def builder_page(per_topic):
     hero_ = hero("Build your own paper", "Pick any topics – a whole section such as 3.7 Fields, or single topics from anywhere – choose how many marks, "
                  "and get a paper that adds up exactly. Section A uses real AQA questions; Section B uses questions written for this site. "
-                 "Every paper has a link, so you can come back to the same one or share it.")
+                 "Every paper has a link, so you can come back to the same one or share it. Have the "
+                 '<a href="official/AQA-7408-DATA.pdf" target="_blank">Data and Formulae Booklet</a> open: real AQA questions take constants and data from it.')
     secs = ""
     for sec in SECTIONS:
         ts = [t for t in TOPICS if t["module"] == sec["n"]]
