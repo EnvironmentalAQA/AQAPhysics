@@ -938,10 +938,15 @@
    {
     "id": "1-JUN17-01",
     "q": 1,
-    "marks": 8,
+    "marks": 10,
     "essay": false,
-    "stem": "An isotope of potassium is used to date rocks. The isotope decays into an isotope of argon ( Ar ) mainly by electron capture. 1 . 1 K + → Ar + 0 The decay is represented by this equation: 40 0 19 −1 e Complete the equation to show the decay by filling in the gaps.",
+    "stem": "",
     "subs": [
+     {
+      "part": 1,
+      "marks": 2,
+      "text": "An isotope of potassium is used to date rocks. The isotope decays into an isotope of argon ( Ar ) mainly by electron capture. 1 . 1 K + → Ar + 0 The decay is represented by this equation: 40 0 19 −1 e Complete the equation to show the decay by filling in the gaps."
+     },
      {
       "part": 2,
       "marks": 2,

@@ -93,7 +93,7 @@ def assemble(paper, n, questions, mcqs, used, option=None, seed=0):
         ok = bool(qs) and len(ms_out) == 25
         sections = [("Section A", 0)]
     else:
-        a = best([q for q in questions if q.kind == "prac"], 45, 4, 9, rng, used, reps=(2, 3, 4, 5))
+        a = best([q for q in questions if q.kind == "prac"], 45, 4, 9, rng, used, reps=(2, 3, 4, 5, 6, 7))
         b = best([q for q in questions if sec(q) == OPTIONS[option] and not q.kind], 35, 4, 7, rng, used)
         qs = a + b
         sections = [("Section A", 0), (f"Section B: {['Astrophysics', 'Medical physics', 'Engineering physics', 'Turning points in physics', 'Electronics'][list(OPTIONS).index(option)]}", len(a))]

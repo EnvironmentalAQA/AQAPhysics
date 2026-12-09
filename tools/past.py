@@ -459,6 +459,14 @@ def main():
                 if len(ps) == 1 and ps[0]["part"] is None and ps[0]["marks"] == 0 and \
                         sum(x["marks"] for x in per_q.get(qn - 1, [])) == 1:
                     ps[0]["marks"] = 1
+        # A first part whose "0n.1" label was missed parses as the stem with marks while the numbered parts start at 2
+        # (7408/1 June 2017 Q1): make it part 1 so its marks are kept on the item.
+        for qn in {p["q"] for p in parts}:
+            ps = [p for p in parts if p["q"] == qn]
+            nums = [p["part"] for p in ps if p["part"] is not None]
+            stem = [p for p in ps if p["part"] is None and p["marks"] > 0]
+            if nums and min(nums) == 2 and len(stem) == 1:
+                stem[0]["part"] = 1
         qnums = sorted({p["q"] for p in parts})
         essay_q = None
         total = 0
