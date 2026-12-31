@@ -130,7 +130,7 @@
      {
       "part": "b",
       "marks": 7,
-      "text": "Electrons of wavelength 1.2 × 10 –10 m are required to investigate the spacing between planes of atoms in a crystal. 4 Calculate the momentum of an electron of this wavelength stating an appropriate unit. momentum of electron = ................................................ (ii) Calculate the speed of such an electron. speed of electron = ..............................................m s –1 Calculate the kinetic energy of such an electron. kinetic energy of electron = .................................................... J"
+      "text": "Electrons of wavelength 1.2 × 10 –10 m are required to investigate the spacing between planes of atoms in a crystal. Calculate the momentum of an electron of this wavelength stating an appropriate unit. momentum of electron = ................................................ (ii) Calculate the speed of such an electron. speed of electron = ..............................................m s –1 Calculate the kinetic energy of such an electron. kinetic energy of electron = .................................................... J"
      }
     ],
     "shared": false,
@@ -164,7 +164,7 @@
      {
       "part": "b",
       "marks": 6,
-      "text": "Figure 4 shows the cross-section of a cable consisting of parallel filaments that can be made superconducting, embedded in a cylinder of copper. Figure 4 copper cylinder ﬁ lament The cross-sectional area of the copper in the cable is 2.28 × 10 –7 m 2 . The resistance of the copper in a 1.0 m length of the cable is 0.075 Ω. Calculate the resistivity of the copper, stating an appropriate unit. answer = ...................................................... (ii) State and explain what happens to the resistance of the cable when the embedded filaments of wire are made superconducting."
+      "text": "Figure 4 shows the cross-section of a cable consisting of parallel filaments that can be made superconducting, embedded in a cylinder of copper. Figure 4 copper cylinder ﬁ lament The cross-sectional area of the copper in the cable is 2.28 × 10 –7 m . The resistance of the copper in a 1.0 m length of the cable is 0.075 Ω. Calculate the resistivity of the copper, stating an appropriate unit. answer = ...................................................... (ii) State and explain what happens to the resistance of the cable when the embedded filaments of wire are made superconducting."
      }
     ],
     "shared": false,
@@ -282,7 +282,7 @@
      {
       "part": "b",
       "marks": 8,
-      "text": "The incomplete table shows information for two isotopes of uranium. number of speci Þ c charge of number of protons neutrons nucleus/................... Þ rst isotope 143 second isotope 3.7 × 10 1 Write the unit for the specific charge in the heading of the last column of the table. 1 (ii) In the above table write down the number of protons in the second isotope in the table. Calculate the specific charge of the first isotope and write this in the table. Calculate the number of neutrons in the second isotope and put this number in the table"
+      "text": "The incomplete table shows information for two isotopes of uranium. number of speci Þ c charge of number of protons neutrons nucleus/................... Þ rst isotope 143 second isotope 3.7 × 10 Write the unit for the specific charge in the heading of the last column of the table. (ii) In the above table write down the number of protons in the second isotope in the table. Calculate the specific charge of the first isotope and write this in the table. Calculate the number of neutrons in the second isotope and put this number in the table"
      }
     ],
     "shared": false,
@@ -317,7 +317,7 @@
      {
       "part": "b",
       "marks": 7,
-      "text": "The table below shows how the kinetic energies of electrons with different incident energies may change after collisions with atoms. kinetic energy of electron before kinetic energy of electron after collision/eV collision/eV First electron 5.5 5.5 Second electron 9.0 1.0 2 Explain why one of the electrons loses energy while the other does not. (ii) Convert the energy of 9.0 eV into joules 2 Calculate the maximum frequency of the photon emitted when the 9.0 ev electron collides with an atom. answer.............................Hz"
+      "text": "The table below shows how the kinetic energies of electrons with different incident energies may change after collisions with atoms. kinetic energy of electron before kinetic energy of electron after collision/eV collision/eV First electron 5.5 5.5 Second electron 9.0 1.0 Explain why one of the electrons loses energy while the other does not. (ii) Convert the energy of 9.0 eV into joules Calculate the maximum frequency of the photon emitted when the 9.0 ev electron collides with an atom. answer.............................Hz"
      }
     ],
     "shared": false,
@@ -347,12 +347,12 @@
      {
       "part": "a",
       "marks": 2,
-      "text": "The ∑ + particle is a baryon with strangeness –1. 3 How many quarks does the ∑ + particle contain? answer.......................... 3 (ii) How many of the quarks are strange? answer.........................."
+      "text": "The ∑ + particle is a baryon with strangeness –1. How many quarks does the ∑ + particle contain? answer.......................... (ii) How many of the quarks are strange? answer.........................."
      },
      {
       "part": "b",
       "marks": 5,
-      "text": "The ∑ + decays in the following reaction ∑ + → π + + n 3 State two quantities that are conserved in this reaction. 3 (b) (ii) State a quantity that is not conserved in this reaction. 3 What interaction is responsible for this reaction? 3 Into what particle will the neutron formed in this reaction eventually decay?"
+      "text": "The ∑ + decays in the following reaction ∑ + → π + + n State two quantities that are conserved in this reaction. (ii) State a quantity that is not conserved in this reaction. What interaction is responsible for this reaction? Into what particle will the neutron formed in this reaction eventually decay?"
      }
     ],
     "shared": false,
@@ -376,22 +376,22 @@
     "id": "L-PHYA1-JUN09-04",
     "q": 4,
     "marks": 12,
-    "stem": "When monochromatic light is shone on a clean metal surface, electrons are emitted from the surface due to the photoelectric effect. 4",
+    "stem": "When monochromatic light is shone on a clean metal surface, electrons are emitted from the surface due to the photoelectric effect.",
     "subs": [
      {
       "part": "a",
       "marks": 4,
-      "text": "State and explain the effect on the emitted electrons of 4 increasing the frequency of the light, 4 (ii) increasing the intensity of the light."
+      "text": "State and explain the effect on the emitted electrons of increasing the frequency of the light, (ii) increasing the intensity of the light."
      },
      {
       "part": "b",
       "marks": 2,
-      "text": "The wave model was once an accepted explanation for the nature of light. It was rejected when validated evidence was used to support a particle model of the nature of light. Explain what is meant by validated evidence . Question 4 continues on the next page 4"
+      "text": "The wave model was once an accepted explanation for the nature of light. It was rejected when validated evidence was used to support a particle model of the nature of light. Explain what is meant by validated evidence . Question 4 continues on the next page"
      },
      {
       "part": "c",
       "marks": 6,
-      "text": "The threshold frequency of lithium is 5.5 × 10 14 Hz. Calculate the work function of lithium, stating an appropriate unit, answer ................................... 4 (ii) Calculate the maximum kinetic energy of the emitted electrons when light of frequency 6.2 × 10 14 H Z is incident on the surface of a sample of lithium. answer ...................................J"
+      "text": "The threshold frequency of lithium is 5.5 × 10 Hz. Calculate the work function of lithium, stating an appropriate unit, answer ................................... (ii) Calculate the maximum kinetic energy of the emitted electrons when light of frequency 6.2 × 10 H Z is incident on the surface of a sample of lithium. answer ...................................J"
      }
     ],
     "shared": false,
@@ -416,17 +416,17 @@
     "id": "L-PHYA1-JUN09-05",
     "q": 5,
     "marks": 14,
-    "stem": "A student wishes to collect data so he can plot the I-V curve for a semiconductor diode. 5",
+    "stem": "A student wishes to collect data so he can plot the I-V curve for a semiconductor diode.",
     "subs": [
      {
       "part": "a",
       "marks": 9,
-      "text": "Draw a suitable diagram of the circuit that would enable the student to collect this data. 5 (ii) Describe the procedure the student would follow in order to obtain an I-V curve for the semiconductor diode. The quality of your written communication will be assessed in this question. 5"
+      "text": "Draw a suitable diagram of the circuit that would enable the student to collect this data. (ii) Describe the procedure the student would follow in order to obtain an I-V curve for the semiconductor diode. The quality of your written communication will be assessed in this question."
      },
      {
       "part": "b",
       "marks": 5,
-      "text": "Figure 1 shows an arrangement of a semiconducting diode and two resistors. Figure 1 8.0 Ω A B 4.0 Ω A 12.0 V battery is connected with its positive terminal to A and negative terminal to B. Calculate the current in the 8.0 Ω resistor answer ..................................A 5 (ii) Calculate the current in the 4.0 Ω resistor if the p.d. across the diode, when in forward bias, is 0.65 V expressing your answer to an appropriate number of signi Þ cant Þ gures. answer ...................................A ANSWER IN THE SPACES PROVIDED"
+      "text": "Figure 1 shows an arrangement of a semiconducting diode and two resistors. Figure 1 8.0 Ω A B 4.0 Ω A 12.0 V battery is connected with its positive terminal to A and negative terminal to B. Calculate the current in the 8.0 Ω resistor answer ..................................A (ii) Calculate the current in the 4.0 Ω resistor if the p.d. across the diode, when in forward bias, is 0.65 V expressing your answer to an appropriate number of signi Þ cant Þ gures. answer ...................................A ANSWER IN THE SPACES PROVIDED"
      }
     ],
     "shared": false,
@@ -451,28 +451,18 @@
    {
     "id": "L-PHYA1-JUN09-06",
     "q": 6,
-    "marks": 14,
-    "stem": "Figure 2 shows an ac waveform that is displayed on an oscilloscope screen. Figure 2 The time base of the oscilloscope is set at 1.5 ms per division and the y-gain at 1.5 V per division. 6",
+    "marks": 9,
+    "stem": "Figure 2 shows an ac waveform that is displayed on an oscilloscope screen. Figure 2 The time base of the oscilloscope is set at 1.5 ms per division and the y-gain at 1.5 V per division.",
     "subs": [
      {
       "part": "a",
       "marks": 7,
-      "text": "For the ac waveform shown, 6 Calculate the frequency answer ............................................Hz 6 (ii) Calculate the peak voltage answer ...........................................V the rms voltage answer ............................................V 6"
+      "text": "For the ac waveform shown, Calculate the frequency answer ............................................Hz (ii) Calculate the peak voltage answer ...........................................V the rms voltage answer ............................................V"
      },
      {
       "part": "b",
       "marks": 2,
-      "text": "State and explain the effect on the oscilloscope trace if the time base is switched off. 7 A car battery has an emf of 12 V and an internal resistance of 9.5 × 10 –3 Ω . When the battery is used to start a car the current through the battery is 420 A. 7"
-     },
-     {
-      "part": "a",
-      "marks": 2,
-      "text": "Calculate the voltage across the terminals of the battery, when the current through the battery is 420 A. answer ...........................................V 7"
-     },
-     {
-      "part": "b",
-      "marks": 3,
-      "text": "The copper cable connecting the starter motor to the battery has a length of 0.75m and cross-sectional area of 7.9 × 10 –5 m 2 . The resistance of the cable is 1.6 × 10 –3 Ω . Calculate the resistivity of the copper giving an appropriate unit. answer ................................................."
+      "text": "State and explain the effect on the oscilloscope trace if the time base is switched off."
      }
     ],
     "shared": false,
@@ -485,13 +475,47 @@
     "img": "L-PHYA1-JUN09-06.png",
     "size": [
      794,
-     1265
+     891
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA1-JUN09-06-ms.png",
     "ms_size": [
      689,
-     146
+     97
+    ]
+   },
+   {
+    "id": "L-PHYA1-JUN09-07",
+    "q": 7,
+    "marks": 5,
+    "stem": "A car battery has an emf of 12 V and an internal resistance of 9.5 × 10 –3 Ω . When the battery is used to start a car the current through the battery is 420 A.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Calculate the voltage across the terminals of the battery, when the current through the battery is 420 A. answer ...........................................V"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "The copper cable connecting the starter motor to the battery has a length of 0.75m and cross-sectional area of 7.9 × 10 –5 m . The resistance of the cable is 1.6 × 10 –3 Ω . Calculate the resistivity of the copper giving an appropriate unit. answer ................................................."
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-PHYA1-JUN09-07.png",
+    "size": [
+     794,
+     372
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PHYA1-JUN09-07-ms.png",
+    "ms_size": [
+     689,
+     45
     ]
    }
   ]
@@ -3681,20 +3705,19 @@
      {
       "part": "b",
       "marks": 8,
-      "text": "A student is asked to measure the mass of a rock sample using a steel spring, standard masses and a metre rule. She measured the unstretched length of the spring and then set up the arrangement shown in Figure 2 . Figure 2 spring stand standard mass Describe how you would use this arrangement to measure the mass of the rock sample. State the measurements you would make and explain how you would use the measurements to ﬁ nd the mass of the rock sample. The quality of your written communication will be assessed in this question. (ii) State and explain one modiﬁ cation you could make to the arrangement in Figure 2 to make it more stable. 4 Figure 3 shows the path of a ball thrown horizontally from the top of a tower of height 24 m which is surrounded by level ground. Figure 3 tower P 24 m ground"
+      "text": "A student is asked to measure the mass of a rock sample using a steel spring, standard masses and a metre rule. She measured the unstretched length of the spring and then set up the arrangement shown in Figure 2 . Figure 2 spring stand standard mass Describe how you would use this arrangement to measure the mass of the rock sample. State the measurements you would make and explain how you would use the measurements to ﬁ nd the mass of the rock sample. The quality of your written communication will be assessed in this question. (ii) State and explain one modiﬁ cation you could make to the arrangement in Figure 2 to make it more stable."
      }
     ],
     "shared": false,
     "page": 6,
     "pages": [
      6,
-     7,
-     8
+     7
     ],
     "img": "L-PHYA2-JAN09-03.png",
     "size": [
      794,
-     1340
+     927
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JAN09-03-ms.png",
@@ -3707,7 +3730,7 @@
     "id": "L-PHYA2-JAN09-04",
     "q": 4,
     "marks": 6,
-    "stem": "",
+    "stem": "Figure 3 shows the path of a ball thrown horizontally from the top of a tower of height 24 m which is surrounded by level ground. Figure 3 tower P 24 m ground",
     "subs": [
      {
       "part": "a",
@@ -3728,7 +3751,7 @@
     "img": "L-PHYA2-JAN09-04.png",
     "size": [
      794,
-     373
+     759
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JAN09-04-ms.png",
@@ -3785,20 +3808,19 @@
      {
       "part": "b",
       "marks": 6,
-      "text": "In Figure 6 , the angle of incidence of light ray R at the water-air surface is 60.0°. Explain why this light ray is totally internally reflected at the water surface. (ii) Draw the path of light ray R from the water surface and explain whether or not R enters the glass at the right-hand side of the tank. the refractive index of the glass = 1.50 7 A narrow beam of monochromatic red light is directed at a double slit arrangement. Parallel red and dark fringes are seen on the screen shown in Figure 7 . Figure 7 narrow beam double slits screen"
+      "text": "In Figure 6 , the angle of incidence of light ray R at the water-air surface is 60.0°. Explain why this light ray is totally internally reflected at the water surface. (ii) Draw the path of light ray R from the water surface and explain whether or not R enters the glass at the right-hand side of the tank. the refractive index of the glass = 1.50"
      }
     ],
     "shared": false,
     "page": 10,
     "pages": [
      10,
-     11,
-     12
+     11
     ],
     "img": "L-PHYA2-JAN09-06.png",
     "size": [
      794,
-     1340
+     1003
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JAN09-06-ms.png",
@@ -3811,7 +3833,7 @@
     "id": "L-PHYA2-JAN09-07",
     "q": 7,
     "marks": 12,
-    "stem": "",
+    "stem": "A narrow beam of monochromatic red light is directed at a double slit arrangement. Parallel red and dark fringes are seen on the screen shown in Figure 7 . Figure 7 narrow beam double slits screen",
     "subs": [
      {
       "part": "a",
@@ -3833,7 +3855,7 @@
     "img": "L-PHYA2-JAN09-07.png",
     "size": [
      794,
-     481
+     790
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JAN09-07-ms.png",
@@ -3856,7 +3878,7 @@
     "id": "L-PHYA2-JUN09-01",
     "q": 1,
     "marks": 13,
-    "stem": "A cyclist pedals downhill on a road, as shown in Figure 1 , from rest at the top of the hill and reaches a horizontal section of the road at a speed of 16 m s –1 . The total mass of the cyclist and the cycle is 68 kg. Figure 1 1",
+    "stem": "A cyclist pedals downhill on a road, as shown in Figure 1 , from rest at the top of the hill and reaches a horizontal section of the road at a speed of 16 m s –1 . The total mass of the cyclist and the cycle is 68 kg. Figure 1",
     "subs": [
      {
       "part": "a",
@@ -3866,25 +3888,19 @@
      {
       "part": "b",
       "marks": 6,
-      "text": "The cyclist stops pedalling on reaching the horizontal section of the road and slows to a standstill 160 m further along this section of the road. Assume the deceleration is uniform. Calculate the time taken by the cyclist to travel this distance. answer..................................s (ii) Calculate the average horizontal force on the cyclist and the cycle during this time. answer...........................N 2 Figure 2 shows a dockside crane that is used to lift a container of mass 22000 kg from a cargo ship onto the quayside. The container is lifted by four identical ‘lifting’ cables attached to the top corners of the container. Figure 2 P being raised Q 2"
-     },
-     {
-      "part": "a",
-      "marks": 0,
-      "text": "When the container is being raised, its centre of mass is at a horizontal distance 32 m from the nearest vertical pillar PQ of the crane’s supporting frame."
+      "text": "The cyclist stops pedalling on reaching the horizontal section of the road and slows to a standstill 160 m further along this section of the road. Assume the deceleration is uniform. Calculate the time taken by the cyclist to travel this distance. answer..................................s (ii) Calculate the average horizontal force on the cyclist and the cycle during this time. answer...........................N"
      }
     ],
     "shared": false,
     "page": 2,
     "pages": [
      2,
-     3,
-     4
+     3
     ],
     "img": "L-PHYA2-JUN09-01.png",
     "size": [
      794,
-     1631
+     1078
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JUN09-01-ms.png",
@@ -3897,17 +3913,17 @@
     "id": "L-PHYA2-JUN09-02",
     "q": 2,
     "marks": 12,
-    "stem": "",
+    "stem": "Figure 2 shows a dockside crane that is used to lift a container of mass 22000 kg from a cargo ship onto the quayside. The container is lifted by four identical ‘lifting’ cables attached to the top corners of the container. Figure 2 P being raised Q",
     "subs": [
      {
       "part": "a",
       "marks": 7,
-      "text": "Assume the tension in each of the four lifting cables is the same. Calculate the tension in each cable when the container is lifted at constant velocity. answer...........................N (ii) Calculate the moment of the container’s weight about the point Q on the quayside, stating an appropriate unit. answer........................... 2 Describe and explain one feature of the crane that prevents it from toppling over when it is lifting a container."
+      "text": "When the container is being raised, its centre of mass is at a horizontal distance 32 m from the nearest vertical pillar PQ of the crane’s supporting frame. Assume the tension in each of the four lifting cables is the same. Calculate the tension in each cable when the container is lifted at constant velocity. answer...........................N (ii) Calculate the moment of the container’s weight about the point Q on the quayside, stating an appropriate unit. answer........................... Describe and explain one feature of the crane that prevents it from toppling over when it is lifting a container."
      },
      {
       "part": "b",
       "marks": 5,
-      "text": "Each cable has an area of cross-section of 3.8 × 10 –4 m 2 . Calculate the tensile stress in each cable, stating an appropriate unit. answer.................................. (ii) Just before the container shown in Figure 2 was raised from the ship, the length of each lifting cable was 25 m. Show that each cable extended by 17 mm when the container was raised from the ship. Young modulus of steel = 2.1 × 10 11 Pa"
+      "text": "Each cable has an area of cross-section of 3.8 × 10 –4 m Calculate the tensile stress in each cable, stating an appropriate unit. answer.................................. (ii) Just before the container shown in Figure 2 was raised from the ship, the length of each lifting cable was 25 m. Show that each cable extended by 17 mm when the container was raised from the ship. Young modulus of steel = 2.1 × 10 Pa"
      }
     ],
     "shared": false,
@@ -3919,7 +3935,7 @@
     "img": "L-PHYA2-JUN09-02.png",
     "size": [
      794,
-     752
+     1277
     ],
     "ms_page": 3,
     "ms_img": "L-PHYA2-JUN09-02-ms.png",
@@ -3967,7 +3983,7 @@
     "id": "L-PHYA2-JUN09-04",
     "q": 4,
     "marks": 9,
-    "stem": "A student investigated how the extension of a rubber cord varied with the force used to extend it. She measured the extension for successive increases of the force and then for successive decreases. Figure 5 shows a graph of her results. Figure 5 force increasing force decreasing force extension 4",
+    "stem": "A student investigated how the extension of a rubber cord varied with the force used to extend it. She measured the extension for successive increases of the force and then for successive decreases. Figure 5 shows a graph of her results. Figure 5 force increasing force decreasing force extension",
     "subs": [
      {
       "part": "a",
@@ -4007,7 +4023,7 @@
      {
       "part": "a",
       "marks": 5,
-      "text": "Figure 6 represents a progressive wave travelling from left to right on a stretched string. Figure 6 direction of wave travel X Y 0.50 m 5 Calculate the wavelength of the wave. answer...................................m (ii) The frequency of the wave is 22 Hz. Calculate the speed of the wave. answer............................m s –1 State the phase difference between points X and Y on the string, giving an appropriate unit. answer.............................. 5"
+      "text": "Figure 6 represents a progressive wave travelling from left to right on a stretched string. Figure 6 direction of wave travel X Y 0.50 m Calculate the wavelength of the wave. answer...................................m (ii) The frequency of the wave is 22 Hz. Calculate the speed of the wave. answer............................m s –1 State the phase difference between points X and Y on the string, giving an appropriate unit. answer.............................."
      },
      {
       "part": "b",
@@ -4037,7 +4053,7 @@
     "id": "L-PHYA2-JUN09-06",
     "q": 6,
     "marks": 9,
-    "stem": "An optical fibre used for communications has a core of refractive index 1.55 which is surrounded by cladding of refractive index 1.45. Figure 7 cladding P 60.0° core Q θ cladding 6",
+    "stem": "An optical fibre used for communications has a core of refractive index 1.55 which is surrounded by cladding of refractive index 1.45. Figure 7 cladding P 60.0° core Q θ cladding",
     "subs": [
      {
       "part": "a",
@@ -9748,7 +9764,7 @@
      {
       "part": "a",
       "marks": 2,
-      "text": "Draw a graph on the axes below to show how the volume of the gas varies with temperature in o C. volume / 10 –3 m 3 –300 –250 –200 –150 –100 –50 temperature /°C"
+      "text": "Draw a graph on the axes below to show how the volume of the gas varies with temperature in o C. volume / 10 –3 m –300 –250 –200 –150 –100 –50 temperature /°C"
      },
      {
       "part": "b",
@@ -10426,7 +10442,7 @@
     "ms_page": 3,
     "ms_img": "L-PHYA5-JUN15-01-ms.png",
     "ms_size": [
-     690,
+     697,
      628
     ]
    },
@@ -10466,7 +10482,7 @@
     "ms_page": 4,
     "ms_img": "L-PHYA5-JUN15-02-ms.png",
     "ms_size": [
-     690,
+     697,
      1102
     ]
    },
@@ -10507,7 +10523,7 @@
     "ms_page": 5,
     "ms_img": "L-PHYA5-JUN15-03-ms.png",
     "ms_size": [
-     690,
+     697,
      1252
     ]
    },
@@ -10541,7 +10557,7 @@
     "ms_page": 7,
     "ms_img": "L-PHYA5-JUN15-04-ms.png",
     "ms_size": [
-     690,
+     697,
      337
     ]
    },
@@ -10586,7 +10602,7 @@
     "ms_page": 8,
     "ms_img": "L-PHYA5-JUN15-05-ms.png",
     "ms_size": [
-     690,
+     697,
      784
     ]
    }
@@ -10973,7 +10989,7 @@
      {
       "part": "b",
       "marks": 5,
-      "text": "A telescope design very similar to the Cassegrain was first proposed by James Gregory in 1663. His telescope design was also the first to include a parabolic primary reflector. The use of a parabolic reflector overcomes the problem of spherical aberration. Draw a ray diagram to show how spherical aberration is caused by a concave spherical mirror. The first telescope constructed to this design had a primary mirror of diameter 0.15m. Calculate the minimum angular separation which could be resolved by this telescope when observing point sources of light of wavelength 630nm. State an appropriate unit. answer = ........................................... The astronomer Edmund Halley claimed to have used this telescope to observe the Cassini division, a dark band in the rings of Saturn. Calculate the angle subtended by the width of this band at the Earth, and comment on whether Halley’s claim is likely to be valid. width of Cassini division = 4.8 × 10 3 km distance from Earth to Saturn = 1.4 × 10 9 km answer = ..........................................."
+      "text": "A telescope design very similar to the Cassegrain was first proposed by James Gregory in 1663. His telescope design was also the first to include a parabolic primary reflector. The use of a parabolic reflector overcomes the problem of spherical aberration. Draw a ray diagram to show how spherical aberration is caused by a concave spherical mirror. The first telescope constructed to this design had a primary mirror of diameter 0.15m. Calculate the minimum angular separation which could be resolved by this telescope when observing point sources of light of wavelength 630nm. State an appropriate unit. answer = ........................................... The astronomer Edmund Halley claimed to have used this telescope to observe the Cassini division, a dark band in the rings of Saturn. Calculate the angle subtended by the width of this band at the Earth, and comment on whether Halley’s claim is likely to be valid. width of Cassini division = 4.8 × 10 km distance from Earth to Saturn = 1.4 × 10 km answer = ..........................................."
      }
     ],
     "shared": false,
@@ -14102,7 +14118,7 @@
     "ms_page": 3,
     "ms_img": "L-PHYA5C-JUN15-01-ms.png",
     "ms_size": [
-     690,
+     697,
      697
     ]
    },
@@ -14144,7 +14160,7 @@
     "ms_page": 4,
     "ms_img": "L-PHYA5C-JUN15-02-ms.png",
     "ms_size": [
-     690,
+     697,
      264
     ]
    },
@@ -14183,7 +14199,7 @@
     "ms_page": 4,
     "ms_img": "L-PHYA5C-JUN15-03-ms.png",
     "ms_size": [
-     690,
+     697,
      1567
     ]
    },
@@ -14223,7 +14239,7 @@
     "ms_page": 6,
     "ms_img": "L-PHYA5C-JUN15-04-ms.png",
     "ms_size": [
-     690,
+     696,
      582
     ]
    }
@@ -14669,7 +14685,7 @@
     "id": "L-PHYA5D-JUN11-04",
     "q": 4,
     "marks": 8,
-    "stem": "In an experiment, a beam of protons moving along a straight line at a constant speed of 8 ms –1 took 95ns to travel between two detectors at a fixed distance d 0 apart. As 1.8 × 10 shown in Figure 5 . Figure 5 detector detector d 0 beam of protons",
+    "stem": "In an experiment, a beam of protons moving along a straight line at a constant speed of 1.8 × 10 ms –1 took 95ns to travel between two detectors at a fixed distance d 0 apart. As shown in Figure 5 . Figure 5 detector detector d 0 beam of protons",
     "subs": [
      {
       "part": "a",
@@ -14679,7 +14695,7 @@
      {
       "part": "b",
       "marks": 5,
-      "text": "A proton is moving at a speed of 1.8 × 10 8 ms –1 Calculate the ratio kinetic energy of the proton rest energy of the proton answer = ........................................."
+      "text": "A proton is moving at a speed of 1.8 × 10 ms –1 Calculate the ratio kinetic energy of the proton rest energy of the proton answer = ........................................."
      }
     ],
     "shared": false,
