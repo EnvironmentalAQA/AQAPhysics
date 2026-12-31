@@ -100,7 +100,7 @@ QUESTIONS = [
         P(r"A 470 μF capacitor is charged to 12 V. Calculate the charge and the energy stored.", 2, [r"$Q$ = 5.6 × 10$^{-3}$ C;", r"$E$ = 0.034 J;"], d=1),
         P(r"It discharges through a 10 kΩ resistor. Calculate the charge remaining after 10 s.", 3,
           [r"6.7 × 10$^{-4}$ C;", r"Time constant = $RC$ = 4.7 s;", r"$Q=Q_0e^{-t/RC}$;"], d=3, answer=r"6.7 × 10$^{-4}$ C", unit="C"),
-        P(r"Calculate the time for the charge to halve.", 1, [r"3.3 s (0.69 $RC$);"], d=2),
+        P(r"Calculate the time for the charge to halve.", 1, [r"3.3 s (0.69 $RC$; accept 3.2);"], d=2),
     ]),
     Q("CAP-02", "capacitors", title="Required practical 9", kind="prac", parts=[
         P(r"A capacitor discharges through a 100 kΩ resistor. A graph of $\ln V$ against $t$ is a straight line with gradient −0.20 s$^{-1}$. Determine the capacitance.", 3,
@@ -147,7 +147,7 @@ QUESTIONS = [
         P(r"A 50-turn coil of area 0.010 m$^2$ rotates at 50 Hz in a field of 0.20 T. Calculate the peak emf and the rms emf.", 3,
           [r"Peak emf = $BAN\omega$;", r"= 31 V;", r"rms = 22 V;"], d=2),
         P(r"A search coil connected to an oscilloscope is placed near a coil carrying alternating current. Describe how the induced emf varies as the angle between the plane of the search coil and the field changes.", 2,
-          [r"Emf is maximum when the field is perpendicular to the plane of the coil (normal parallel to field);", r"Zero when the field is parallel to the plane – varies with the cosine of the angle;"], d=3),
+          [r"Emf is maximum when the field is perpendicular to the plane of the coil (normal parallel to field);", r"Zero when the field is parallel to the plane – varies with the cosine of the angle between the field and the normal to the coil (the sine of the angle between the field and its plane);"], d=3),
     ]),
     # ------------------------------------------------------------------ radioactivity
     Q("RAD-01", "radioactivity", title="Half-life and activity", parts=[

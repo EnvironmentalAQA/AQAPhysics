@@ -157,9 +157,9 @@ QUESTIONS = [
     # ------------------------------------------------------------------ work, energy, power
     Q("WEP-01", "work-energy", title="A crane", parts=[
         P(r"A crane lifts a 500 kg load through 12 m at constant speed in 20 s. Calculate the useful power output.", 2, [r"2.9 kW (2940 W);", r"Work = $mgh$ = 5.9 × 10$^4$ J, divided by time;"], d=1,
-          answer="2.9 kW", unit="W"),
+          answer="2.9 kW", unit="kW"),
         P(r"The motor's input power is 4.0 kW. Calculate its efficiency.", 1, [r"74%;"], d=1),
-        P(r"A car travels at 25 m s$^{-1}$ against a resistive force of 600 N. Calculate the power needed.", 1, [r"15 kW;"], d=1, answer="15 kW", unit="W"),
+        P(r"A car travels at 25 m s$^{-1}$ against a resistive force of 600 N. Calculate the power needed.", 1, [r"15 kW;"], d=1, answer="15 kW", unit="kW"),
     ]),
     Q("WEP-02", "work-energy", title="A roller coaster", parts=[
         P(r"A roller coaster car starts from rest and descends a vertical height of 30 m. Calculate its speed at the bottom if no energy is dissipated.", 2,

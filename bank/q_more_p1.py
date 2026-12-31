@@ -56,7 +56,7 @@ QUESTIONS = [
     ]),
     Q("PAR-06", "particles", title="Forces in the nucleus", parts=[
         P(r"Sketch a graph showing how the strong nuclear force between two nucleons varies with separation, from 0 to 5 fm.", 3,
-          [r"Repulsive (shown negative or labelled) below about 0.5 fm;", r"Attractive maximum at about 1 fm;", r"Falls to zero by about 3 fm;"], d=2, draw=1),
+          [r"Repulsive (on the opposite side of the axis from the attraction) below about 0.5 fm;", r"Attractive maximum at about 1 fm;", r"Falls to zero by about 3 fm;"], d=2, draw=1),
         P(r"Explain why nuclei larger than a certain size are unstable.", 2,
           [r"The strong force has a short range (about 3 fm) so acts only between neighbouring nucleons;", r"The electrostatic repulsion acts between all protons, so in large nuclei it can exceed the strong attraction;"], d=3),
     ]),
@@ -153,7 +153,7 @@ QUESTIONS = [
     ]),
     Q("INT-04", "interference", title="Young's double slits", parts=[
         P(r"Laser light of wavelength 633 nm passes through two slits 0.50 mm apart. Calculate the fringe spacing on a screen 2.0 m away.", 2,
-          [r"$w=\frac{\lambda D}{s}$;", r"= 2.5 × 10$^{-3}$ m;"], d=1, answer="2.5 mm", unit="m"),
+          [r"$w=\frac{\lambda D}{s}$;", r"= 2.5 × 10$^{-3}$ m = 2.5 mm;"], d=1, answer="2.5 mm", unit="mm"),
         P(r"Explain why the light from the two slits must be coherent to produce a stable pattern.", 2, [r"Coherent: constant phase difference (and same frequency);", r"So the positions of the bright and dark fringes stay fixed;"], d=2),
         P(r"State one safety precaution when using a laser.", 1, [r"Do not look into the beam / avoid reflections / wear laser goggles / use a warning sign;"], d=1),
         P(r"The laser is replaced by white light. Describe the pattern seen.", 2, [r"Central white fringe;", r"Side fringes are coloured spectra, with blue nearer the centre and red further out;"], d=3),
@@ -240,7 +240,7 @@ QUESTIONS = [
     ]),
     Q("MAT-04", "materials", title="Young modulus of a wire", also=["practical"], parts=[
         P(r"A steel wire of length 2.0 m and diameter 0.50 mm supports a load of 80 N. The Young modulus of steel is 2.0 × 10$^{11}$ Pa. Calculate the extension.", 3,
-          [r"Area = 1.96 × 10$^{-7}$ m$^2$;", r"Stress = 4.1 × 10$^8$ Pa;", r"Extension = $\frac{\sigma L}{E}$ = 4.1 × 10$^{-3}$ m;"], d=2, answer="4.1 mm", unit="m"),
+          [r"Area = 1.96 × 10$^{-7}$ m$^2$;", r"Stress = 4.1 × 10$^8$ Pa;", r"Extension = $\frac{\sigma L}{E}$ = 4.1 × 10$^{-3}$ m = 4.1 mm;"], d=2, answer="4.1 mm", unit="mm"),
         P(r"Calculate the elastic strain energy stored.", 1, [r"½ × 80 × 4.1 × 10$^{-3}$ = 0.16 J;"], d=2),
         P(r"Describe how the Young modulus could be measured in the laboratory.", 6,
           [r"Long, thin wire clamped at one end, passing over a pulley with a marker / or a Searle's apparatus with a reference wire;", r"Measure original length with a metre rule and diameter at several points with a micrometer;",
@@ -309,7 +309,7 @@ QUESTIONS = [
       figs=[T(["$I$ / A", "0.20", "0.40", "0.60", "0.80", "1.00"], [["$V$ / V", "1.42", "1.33", "1.25", "1.16", "1.08"]], caption="Table 1")],
       parts=[
         P(r"The table shows the terminal pd $V$ and current $I$ for a cell connected to a variable resistor. Use the data to determine the emf and internal resistance.", 4,
-          [r"Plot $V$ against $I$ (or use two widely spaced points);", r"Gradient = −0.43 Ω, so $r$ = 0.43 Ω;", r"Intercept = $\varepsilon$;", r"= 1.51 V (accept 1.50–1.52);"], d=3),
+          [r"Plot $V$ against $I$ (or use two widely spaced points);", r"Gradient = −0.43 Ω, so $r$ = 0.43 Ω (accept 0.42–0.44);", r"Intercept = $\varepsilon$;", r"= 1.50 V (accept 1.49–1.52);"], d=3),
         P(r"Explain why the current should not be left on for long periods during the experiment.", 2, [r"The cell's internal resistance / emf changes as it heats up or runs down;", r"Switch off between readings to keep $r$ constant;"], d=2),
     ]),
     Q("EMF-06", "emf-internal-resistance", title="Cells in combination", parts=[

@@ -93,7 +93,7 @@ QUESTIONS = [
     ]),
     Q("AST-04", "stars", title="Black-body radiation", parts=[
         P(r"The peak wavelength of a star's spectrum is 290 nm. Calculate its surface temperature and state its spectral class.", 3,
-          [r"10 000 K;", r"$\lambda_{max}T$ = 2.9 × 10$^{-3}$ m K;", r"Class A (or B);"], d=2),
+          [r"10 000 K;", r"$\lambda_{max}T$ = 2.9 × 10$^{-3}$ m K;", r"Class A (7500–11 000 K);"], d=2),
         P(r"The star's luminosity is 3.0 × 10$^{28}$ W. Calculate its radius.", 3,
           [r"2.1 × 10$^9$ m;", r"$P=\sigma AT^4$ with $A=4\pi r^2$;", r"Correct rearrangement;"], d=3, answer=r"2.1 × 10$^9$ m", unit="m"),
     ]),
@@ -101,8 +101,8 @@ QUESTIONS = [
         P(r"Describe the evolution of a star like the Sun on a Hertzsprung–Russell diagram, from the main sequence onwards.", 4,
           [r"Leaves the main sequence when hydrogen in the core runs out;", r"Moves up and to the right to become a red giant (cooler, more luminous);",
            r"Outer layers lost (planetary nebula);", r"Core becomes a white dwarf: down and to the left (hot, dim);"], d=2),
-        P(r"Calculate the Schwarzschild radius of a black hole of mass 10 solar masses (solar mass = 1.99 × 10$^{30}$ kg).", 2, [r"3.0 × 10$^4$ m;", r"$R_s=\frac{2GM}{c^2}$;"], d=2,
-          answer=r"3.0 × 10$^4$ m", unit="m"),
+        P(r"Calculate the Schwarzschild radius of a black hole of mass 10 solar masses (solar mass = 1.99 × 10$^{30}$ kg).", 2, [r"2.95 × 10$^4$ m (accept 2.9 or 3.0 × 10$^4$ m);", r"$R_s=\frac{2GM}{c^2}$;"], d=2,
+          answer=r"2.95 × 10$^4$ m", unit="m"),
     ]),
     Q("AST-06", "cosmology", title="Hubble's law", parts=[
         P(r"A galaxy has a red shift $z$ = 0.050. Calculate its recession speed.", 1, [r"1.5 × 10$^7$ m s$^{-1}$;"], d=1),
@@ -148,7 +148,7 @@ QUESTIONS = [
     ]),
     Q("MED-06", "radionuclide-imaging", title="Technetium-99m", parts=[
         P(r"Technetium-99m has a physical half-life of 6.0 hours and a biological half-life of 24 hours. Calculate the effective half-life.", 2,
-          [r"4.8 hours;", r"$\frac{1}{T_E}=\frac{1}{T_P}+\frac{1}{T_B}$;"], d=2, answer="4.8 hours", unit="h"),
+          [r"4.8 hours;", r"$\frac{1}{T_E}=\frac{1}{T_P}+\frac{1}{T_B}$;"], d=2, answer="4.8 hours", unit="hours"),
         P(r"Explain three reasons why technetium-99m is suitable as a tracer.", 3, [r"Emits only γ radiation (weakly ionising, detectable outside the body);", r"Short half-life so low dose;", r"Can be produced on site from a molybdenum generator / combines with many compounds;"], d=2),
         P(r"Describe the principle of a PET scan.", 2, [r"Positron emitter in a tracer; positrons annihilate with electrons;", r"Two γ photons in opposite directions detected in coincidence to locate the source;"], d=3),
     ]),
@@ -174,7 +174,7 @@ QUESTIONS = [
     ]),
     Q("ENG-03", "rotational-dynamics", title="Power and work in rotation", parts=[
         P(r"A motor produces a torque of 25 N m at 3000 revolutions per minute. Calculate its power output.", 2, [r"7.9 kW;", r"$P=T\omega$ with $\omega$ = 314 rad s$^{-1}$;"], d=2,
-          answer="7.9 kW", unit="W"),
+          answer="7.9 kW", unit="kW"),
         P(r"Calculate the work done by this torque in 100 revolutions.", 1, [r"1.6 × 10$^4$ J;"], d=2),
         P(r"A torque of 2.0 N m acts on a disc at rest for 5.0 s. State its final angular momentum and the name of the quantity torque × time.", 2,
           [r"10 N m s;", r"Angular impulse;"], d=2),
@@ -194,7 +194,7 @@ QUESTIONS = [
     Q("ENG-06", "thermodynamics-engines", title="Indicator diagrams", parts=[
         P(r"State what the area enclosed by an indicator diagram represents.", 1, [r"The net work done per cycle;"], d=1),
         P(r"A four-stroke engine does 600 J of net work per cycle and runs at 2400 revolutions per minute. Calculate its indicated power.", 3,
-          [r"12 kW;", r"Four-stroke: one cycle every two revolutions;", r"20 cycles per second × 600 J;"], d=3, answer="12 kW", unit="W"),
+          [r"12 kW;", r"Four-stroke: one cycle every two revolutions;", r"20 cycles per second × 600 J;"], d=3, answer="12 kW", unit="kW"),
         P(r"Explain the difference between indicated power and brake power.", 1, [r"Brake power is the output at the crankshaft = indicated power − power lost to friction;"], d=2),
     ]),
     Q("ENG-07", "thermodynamics-engines", title="Heat pumps", parts=[
@@ -246,7 +246,7 @@ QUESTIONS = [
     # ------------------------------------------------------------------ Electronics
     Q("ELC-01", "semiconductors-signals", title="Zener diodes and MOSFETs", parts=[
         P(r"A 5.6 V Zener diode is connected in reverse bias in series with a 220 Ω resistor across a 12 V supply. Calculate the current in the resistor.", 2,
-          [r"29 mA;", r"pd across resistor = 6.4 V;"], d=2, answer="29 mA", unit="A"),
+          [r"29 mA;", r"pd across resistor = 6.4 V;"], d=2, answer="29 mA", unit="mA"),
         P(r"State a use of this circuit.", 1, [r"A stable reference voltage / voltage regulator;"], d=1),
         P(r"Give two properties of a MOSFET that make it suitable as a switch.", 2, [r"Very high input resistance (draws almost no current);", r"Low resistance when on / switches at a threshold gate voltage;"], d=2),
     ]),

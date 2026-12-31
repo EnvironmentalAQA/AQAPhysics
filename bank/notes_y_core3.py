@@ -23,7 +23,7 @@ NOTES = [
     D("electric-fields", [r"Electron beams in a uniform field: horizontal velocity constant, vertical acceleration $a = eE/m$."], [
         (r"Find the force between two 2.0 μC charges 0.10 m apart (2)", [r"$F = Q_1Q_2/4\pi\varepsilon_0r^2 = 8.99 \times 10^9 \times (2.0 \times 10^{-6})^2/0.10^2$.", r"$= 3.6$ N (repulsive)."])], H),
     D("capacitors", [r"Charge–time and current–time graphs on discharge are exponential decays; on charging, the p.d. rises asymptotically to the supply p.d."], [
-        (r"A 470 μF capacitor discharges through 10 kΩ from 12 V. Find the p.d. after 5.0 s (3)", [r"$RC = 470 \times 10^{-6} \times 10 \times 10^3 = 4.7$ s.", r"$V = 12e^{-5.0/4.7}$.", r"$= 4.2$ V."])], H),
+        (r"A 470 μF capacitor discharges through 10 kΩ from 12 V. Find the p.d. after 5.0 s (3)", [r"$RC = 470 \times 10^{-6} \times 10 \times 10^3 = 4.7$ s.", r"$V = 12e^{-5.0/4.7}$.", r"$= 4.1$ V."])], H),
     D("magnetic-fields", [r"Mass spectrometers and cyclotrons use the circular path of charges in a magnetic field."], [
         (r"An electron at $3.0 \times 10^7$ m s$^{-1}$ enters a 2.0 mT field at right angles. Find the radius of its path (2)", [r"$r = mv/BQ = 9.11 \times 10^{-31} \times 3.0 \times 10^7/(2.0 \times 10^{-3} \times 1.60 \times 10^{-19})$.", r"$= 0.085$ m."])], H),
     D("electromagnetic-induction", [r"Explain induction in terms of the conductor cutting field lines or a changing flux linkage."], [
