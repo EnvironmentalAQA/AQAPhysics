@@ -37,7 +37,7 @@ NOTES = [
 
     N("cosmology", [
         ("Exam detail", [
-            r"Doppler effect: $\frac{\Delta f}{f} = -\frac{\Delta\lambda}{\lambda} = -\frac{v}{c}$; red shift $z = -v/c$.",
+            r"Doppler effect: $\frac{\Delta f}{f} = -\frac{\Delta\lambda}{\lambda} = \frac{v}{c}$; red shift $z = -v/c$ (in these formulae $v$ is positive towards you, so a receding galaxy has $z>0$).",
             r"Hubble's law $v = Hd$; age of the universe ≈ $1/H$. Evidence for the Big Bang: Hubble's law, cosmic microwave background radiation, relative abundance of hydrogen and helium.",
             r"Dark energy and the accelerating expansion (type Ia supernovae).",
             r"Quasars: very powerful, very distant active galactic nuclei.",

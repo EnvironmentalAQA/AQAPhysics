@@ -42,7 +42,7 @@ QUESTIONS = [
       parts=[
           P(r"Explain how the student should measure the period accurately.", 3, [r"Time many (20) oscillations and divide by 20;", r"Use a fiducial marker at the equilibrium position;", r"Repeat and average; small amplitude, vertical oscillations only;"], d=2),
           P(r"Determine the spring constant using a graph of $T^2$ against $m$.", 4,
-            [r"$T$ values: 0.445, 0.630, 0.770, 0.890, 0.995 s;", r"$T^2$ values calculated and plotted, straight line through origin;", r"Gradient = 1.97 s$^2$ kg$^{-1}$ = $\frac{4\pi^2}{k}$;", r"$k$ = 20 N m$^{-1}$;"], d=3),
+            [r"$T$ values: 0.445, 0.630, 0.770, 0.890, 0.995 s;", r"$T^2$ values calculated and plotted, straight line through origin;", r"Gradient = 1.98 s$^2$ kg$^{-1}$ = $\frac{4\pi^2}{k}$;", r"$k$ = 20 N m$^{-1}$;"], d=3),
           P(r"State one reason why the graph might not pass exactly through the origin.", 1, [r"The mass of the spring (and hanger) also oscillates;"], d=3),
       ]),
     Q("PRA-26", "practical", title="Inverse-square law for gamma radiation", kind="prac", also=["radioactivity"],
@@ -112,7 +112,7 @@ QUESTIONS = [
            r"Cooler stars have too few atoms in n = 2; hotter stars ionise the hydrogen;"], d=4),
         P(r"Sketch an HR diagram showing the main sequence, red giants and white dwarfs. Label the axes with suitable scales.", 3,
           [r"Absolute magnitude (−10 to +15) on y-axis, temperature decreasing from left (50 000 K) to right (2500 K);", r"Main sequence diagonal band from top left to bottom right;", r"Giants top right; white dwarfs bottom left;"], d=2, draw=1),
-        P(r"Calculate the Schwarzschild radius of a black hole of 10 solar masses (solar mass = 1.99 × 10$^{30}$ kg).", 1, [r"$R_s=\frac{2GM}{c^2}$ = 3.0 × 10$^4$ m;"], d=2),
+        P(r"Calculate the Schwarzschild radius of a black hole of 10 solar masses (solar mass = 1.99 × 10$^{30}$ kg).", 1, [r"$R_s=\frac{2GM}{c^2}$ = 2.95 × 10$^4$ m (accept 2.9 or 3.0 × 10$^4$ m);"], d=2),
     ]),
     Q("AST-26", "cosmology", title="Red shift and Hubble's law", parts=[
         P(r"The hydrogen-alpha line, wavelength 656.3 nm in the laboratory, is observed at 662.9 nm in a galaxy's spectrum. Calculate the recession speed.", 2, [r"$z=\frac{\Delta\lambda}{\lambda}$ = 0.0101;", r"$v=zc$ = 3.0 × 10$^6$ m s$^{-1}$;"], d=2),
@@ -224,7 +224,7 @@ QUESTIONS = [
     ]),
     Q("TUR-25", "relativity", title="Time dilation of muons", parts=[
         P(r"Muons have a mean lifetime of 2.2 μs in their rest frame. Calculate their mean lifetime as measured on Earth when they travel at 0.98$c$.", 2, [r"$\gamma=\frac{1}{\sqrt{1-0.98^2}}$ = 5.0;", r"$t$ = 11 μs;"], d=2),
-        P(r"Calculate the mean distance travelled in the Earth's frame.", 1, [r"3.3 × 10$^3$ m;"], d=2),
+        P(r"Calculate the mean distance travelled in the Earth's frame.", 1, [r"3.3 × 10$^3$ m (accept 3.2 × 10$^3$ m using 11 μs);"], d=2),
         P(r"State the two postulates of Einstein's theory of special relativity.", 2, [r"The laws of physics are the same in all inertial frames;", r"The speed of light in free space is invariant (the same for all observers);"], d=1),
         P(r"A spacecraft 100 m long in its rest frame moves at 0.80$c$. Calculate its length to an observer at rest.", 1, [r"60 m;"], d=2),
     ]),

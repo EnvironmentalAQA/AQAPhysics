@@ -144,7 +144,7 @@ QUESTIONS = [
     ]),
     Q("TUR-28", "relativity", title="Muons and time dilation", parts=[
         P(r"Muons travel at 0.98c. Their mean life at rest is 2.2 μs. Calculate their mean life measured by an observer on Earth.", 2, [r"$\gamma$ = 5.0;", r"$t$ = 11 μs;"], d=2),
-        P(r"Calculate the mean distance travelled in the Earth's frame.", 1, [r"3.3 × 10$^3$ m;"], d=2),
+        P(r"Calculate the mean distance travelled in the Earth's frame.", 1, [r"3.3 × 10$^3$ m (accept 3.2 × 10$^3$ m using 11 μs);"], d=2),
         P(r"State the two postulates of special relativity.", 2, [r"Laws of physics are the same in all inertial frames;", r"Speed of light in free space is the same for all observers;"], d=1),
     ]),
     # ================================================================ Options: electronics

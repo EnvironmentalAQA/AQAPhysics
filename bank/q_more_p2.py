@@ -100,7 +100,7 @@ QUESTIONS = [
     ]),
     Q("ELF-25", "electric-fields", title="Uniform fields", parts=[
         P(r"Two parallel plates 5.0 cm apart have a pd of 2.0 kV between them. Calculate the electric field strength and the force on an electron between them.", 2, [r"$E$ = 4.0 × 10$^4$ V m$^{-1}$;", r"$F$ = 6.4 × 10$^{-15}$ N;"], d=1),
-        P(r"An electron enters the field at 2.5 × 10$^7$ m s$^{-1}$ at right angles to it. The plates are 8.0 cm long. Calculate the vertical deflection of the electron as it leaves the plates.", 4,
+        P(r"An electron enters the field close to the negative plate at 2.5 × 10$^7$ m s$^{-1}$ at right angles to it. The plates are 8.0 cm long. Calculate the vertical deflection of the electron as it leaves the plates.", 4,
           [r"Time between plates = 3.2 × 10$^{-9}$ s;", r"Acceleration = $\frac{eE}{m}$ = 7.0 × 10$^{15}$ m s$^{-2}$;", r"$s=\frac{1}{2}at^2$;", r"= 0.036 m;"], d=4),
         P(r"Describe the path of the electron between the plates and afterwards.", 2, [r"Parabolic between the plates (towards the positive plate);", r"Straight line after leaving the field;"], d=2),
     ]),
@@ -119,7 +119,7 @@ QUESTIONS = [
     Q("CAP-25", "capacitors", title="Discharge", parts=[
         P(r"The 470 μF capacitor charged to 12 V discharges through a 22 kΩ resistor. Calculate the time constant.", 1, [r"10 s;"], d=1),
         P(r"Calculate the pd across the capacitor after 20 s.", 2, [r"$V=V_0e^{-t/RC}$;", r"= 1.7 V;"], d=2, answer="1.7 V", unit="V"),
-        P(r"Calculate the time for the charge to halve.", 1, [r"0.69RC = 7.1 s;"], d=2),
+        P(r"Calculate the time for the charge to halve.", 1, [r"0.69RC = 7.1 s (accept 6.9–7.2);"], d=2),
         P(r"Explain how a graph of $\ln V$ against $t$ can be used to find the time constant.", 2, [r"$\ln V=\ln V_0-\frac{t}{RC}$: a straight line;", r"Gradient = $-\frac{1}{RC}$;"], d=3),
     ]),
     Q("CAP-26", "capacitors", title="Capacitors in practice", also=["practical"], parts=[

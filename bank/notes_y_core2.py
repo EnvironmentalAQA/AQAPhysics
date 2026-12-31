@@ -8,8 +8,8 @@ NOTES = [
         r"Vertical circles: at the top $T + mg = mv^2/r$ (tension least); at the bottom $T - mg = mv^2/r$ (tension greatest).",
     ], [(r"A 0.20 kg mass on a 0.50 m string moves in a horizontal circle at 3.0 rev s$^{-1}$. Find the tension (3)", [
         r"$\omega = 2\pi \times 3.0 = 18.8$ rad s$^{-1}$.",
-        r"$F = m\omega^2 r = 0.20 \times 18.8^2 \times 0.50$.",
-        r"$= 35$ N.",
+        r"$F = m\omega^2 r = 0.20 \times 18.85^2 \times 0.50$.",
+        r"$= 36$ N.",
     ])]),
     D("shm", [
         r"SHM: acceleration proportional to displacement and directed towards equilibrium, $a = -\omega^2 x$. Solutions $x = A\cos\omega t$; $v = \pm\omega\sqrt{A^2 - x^2}$; $a_{max} = \omega^2A$; $v_{max} = \omega A$.",
@@ -93,7 +93,7 @@ NOTES = [
         r"Spectral classes OBAFGKM. Hertzsprung–Russell diagram: main sequence, giants, white dwarfs. Supernovae, neutron stars and black holes (Schwarzschild radius $R_s = 2GM/c^2$).",
     ], []),
     D("cosmology", [
-        r"Doppler effect: $z = v/c$; Hubble's law $v = Hd$; age of the universe ≈ $1/H$.",
+        r"Doppler effect: a galaxy receding at speed $v$ has red shift of size $\Delta\lambda/\lambda = v/c$; Hubble's law $v = Hd$; age of the universe ≈ $1/H$.",
         r"Evidence for the Big Bang: cosmic microwave background radiation and the relative abundance of hydrogen and helium.",
         r"Exoplanet detection: radial velocity method and transit method.",
     ], []),
